@@ -38,6 +38,13 @@ bu politikayı kabul etmiş olursunuz. Veri sorumlusu:
 <tr><td>E-posta adresi</td><td>Hesap oluşturma, ilerlemenin
 cihazlar arası korunması</td><td>Hayır — misafir olarak
 kullanılabilir</td></tr>
+<!-- Neden: Google ile girişte Supabase Auth ad ve profil fotoğrafı bağlantısını otomatik saklar
+     (uygulama adı Koç selamlamasında okur: ai_screen.dart:483,514); kayıt formunda ad alanı yok.
+     Play Veri güvenliği beyanında "Ad" zaten işaretli. -->
+<tr><td>Ad ve profil fotoğrafı bağlantısı</td><td>Yalnızca Google ile
+girişte Google hesabınızdan gelir; ad, uygulamada size adınızla
+seslenmek için kullanılır</td><td>Hayır — yalnızca Google ile giriş
+yapılırsa</td></tr>
 <tr><td>Sınav ve soru yanıtları</td><td>İlerleme takibi, zayıf
 konu analizi, Geçme Garantisi şartlarının hesaplanması</td>
 <td>Evet</td></tr>
@@ -45,6 +52,13 @@ konu analizi, Geçme Garantisi şartlarının hesaplanması</td>
 <td>Hayır</td></tr>
 <tr><td>Kullanım istatistikleri</td><td>Uygulamanın
 iyileştirilmesi</td><td>Evet</td></tr>
+<!-- Neden: Firebase Analytics her kurulumda uygulama örneği kimliği üretir; giriş yapılınca aynı
+     hesap kimliği Firebase'e ve Sentry'ye de verilir (auth_service.dart:280-284). Play'de
+     "Kullanıcı kimlikleri" + "Cihaz veya diğer kimlikler" beyanlıdır. -->
+<tr><td>Uygulama örneği kimliği (Firebase app instance ID); giriş
+yaptıysanız hesap kimliğiniz</td><td>Kullanım istatistiklerinin ve
+hata kayıtlarının aynı kurulum veya hesapla eşleştirilmesi</td>
+<td>Evet</td></tr>
 <tr><td>Hata ve çökme kayıtları</td><td>Teknik sorunların
 giderilmesi</td><td>Evet</td></tr>
 <tr><td>Satın alma bilgisi</td><td>Premium erişimin

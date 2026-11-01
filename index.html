@@ -150,45 +150,22 @@
             <div class="ez-logo">EZ</div>
             <div class="brand-name">ehliyet<span>zeka</span></div>
         </div>
-        <div class="brand-sub">Yapay Zeka Destekli Ehliyet Sınav Hazırlığı</div>
+        <!-- Neden: v1.0'da canlı yapay zeka özelliği yok; "Yapay Zeka Destekli" iddiası kaldırıldı (Play "Yanıltıcı İddialar"). -->
+        <div class="brand-sub">Ehliyet Sınavına Hazırlık Uygulaması</div>
     </header>
 
     <main>
         <h1>Gizlilik Politikası ve Kullanım Şartları</h1>
-        <p class="update-date">Son güncelleme: Haziran 2026</p>
+        <p class="update-date">Son güncelleme: 1 Kasım 2026</p>
 
         <!-- GİZLİLİK -->
+        <!-- Neden: uygulama ve Play'deki gizlilik adresi bu sayfaya (site kökü) gidiyor. Eski uzun bölüm
+             gizlilik.html ile çelişiyordu (Anthropic Claude, "AI planı", Firebase/Sentry yok). Tek kaynak
+             gizlilik.html; burada yalnız onunla çelişmeyen kısa özet + belirgin bağlantı durur. -->
         <section>
             <h2>1. Gizlilik Politikası</h2>
-            <p>Bu uygulama, <strong>Osman Gündüzalp (Bozon Labs)</strong> tarafından işletilen Ehliyet Zeka uygulamasına aittir. Kullanıcı verileriniz yalnızca hizmet kalitesini artırmak ve kişiselleştirilmiş öğrenme deneyimi sunmak amacıyla işlenmektedir.</p>
-
-            <h2>Toplanan Veriler</h2>
-            <ul>
-                <li><strong>Hesap bilgileri:</strong> E-posta adresi (kayıt sırasında)</li>
-                <li><strong>Kullanım verileri:</strong> Çözülen sorular, doğru/yanlış oranları, sınav sonuçları, streak bilgisi</li>
-                <li><strong>Sınav tarihi:</strong> Kişiselleştirilmiş AI planı üretmek için</li>
-                <li><strong>Satın alma durumu:</strong> Premium üyelik bilgisi (RevenueCat — kart bilgileri tarafımızca saklanmaz)</li>
-                <li><strong>Cihaz bilgisi:</strong> İşletim sistemi ve uygulama versiyonu (hata takibi)</li>
-            </ul>
-
-            <h2>Üçüncü Taraf Hizmetler</h2>
-            <ul>
-                <li><strong>Supabase:</strong> Veritabanı ve kimlik doğrulama (AB sunucuları, GDPR uyumlu)</li>
-                <li><strong>Anthropic Claude API:</strong> Yapay zeka açıklamaları (sorular anonim işlenir)</li>
-                <li><strong>RevenueCat:</strong> Uygulama içi satın alma yönetimi</li>
-                <li><strong>Google AdMob:</strong> Reklam gösterimi (yalnızca ücretsiz kullanıcılara)</li>
-            </ul>
-
-            <h2>Veri Güvenliği</h2>
-            <ul>
-                <li>Tüm veriler HTTPS/TLS ile şifreli iletilir</li>
-                <li>Şifreler düz metin olarak hiçbir zaman saklanmaz</li>
-                <li>Ödeme bilgileri tarafımızca işlenmez</li>
-                <li>Supabase Row Level Security (RLS) ile her kullanıcı yalnızca kendi verisine erişir</li>
-            </ul>
-
-            <h2>KVKK Haklarınız</h2>
-            <p>6698 sayılı Kanun kapsamında verilerinize erişme, düzeltme, silme ve işlemeye itiraz etme hakkına sahipsiniz. Hesap silme talebi için <a href="mailto:ehliyetzeka@gmail.com">ehliyetzeka@gmail.com</a> adresine e-posta gönderin — verileriniz 30 gün içinde silinir.</p>
+            <p>Veri sorumlusu: <strong>Osman Gündüzalp (Bozon Labs)</strong>. Ehliyet Zeka'yı misafir olarak kullanabilirsiniz; misafir kullanımda ilerlemeniz yalnızca cihazınızda tutulur. Hesap açarsanız e-posta adresiniz (Google ile girişte adınız da) ve ilerlemeniz, cihazlar arasında korunması için Supabase'de saklanır. Kullanım istatistikleri Google Firebase'e, hata ve çökme kayıtları Sentry'ye, satın alma doğrulaması RevenueCat'e iletilir; isteğe bağlı ödüllü reklamlar Google AdMob ile gösterilir ve reklam gösterimi etkinken reklam kimliği ile IP adresi gibi veriler Google ile paylaşılır (premium kullanıcılara reklam gösterilmez). Verileriniz satılmaz; hesabınızı uygulama içinden ya da <a href="delete_account.html">hesap silme sayfasından</a> silebilirsiniz ve KVKK kapsamındaki haklarınızı kullanabilirsiniz.</p>
+            <a href="gizlilik.html" class="contact-btn">Gizlilik Politikasının tamamı →</a>
         </section>
 
         <hr>
@@ -208,7 +185,7 @@
     </main>
 
     <footer>
-        <p>© 2026 Ehliyet Zeka — Osman Gündüzalp (Bozon Labs) &nbsp;|&nbsp; <a href="mailto:ehliyetzeka@gmail.com">ehliyetzeka@gmail.com</a> &nbsp;|&nbsp; <a href="kaynaklar.html">Kaynaklar ve Yasal Uyarı</a></p>
+        <p>© 2026 Ehliyet Zeka — Osman Gündüzalp (Bozon Labs) &nbsp;|&nbsp; <a href="mailto:ehliyetzeka@gmail.com">ehliyetzeka@gmail.com</a> &nbsp;|&nbsp; <a href="gizlilik.html">Gizlilik Politikası</a> &nbsp;|&nbsp; <a href="kaynaklar.html">Kaynaklar ve Yasal Uyarı</a></p>
     </footer>
 
 </div>
