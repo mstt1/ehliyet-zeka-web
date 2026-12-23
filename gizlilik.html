@@ -25,12 +25,13 @@ footer{margin:48px 0 24px;color:var(--muted);font-size:.9rem}
 <body>
 
 <h1>Gizlilik Politikası</h1>
-<p class="tarih">Son güncelleme: 30 Ekim 2026</p>
+<p class="tarih">Son güncelleme: 23 Aralık 2026</p>
 
 <p>Bu politika, <strong>Ehliyet Zeka</strong> mobil uygulamasının
 kişisel verileri nasıl işlediğini açıklar. Uygulamayı kullanarak
 bu politikayı kabul etmiş olursunuz. Veri sorumlusu:
 <strong>Osman Gündüzalp (Bozon Labs)</strong>.</p>
+<p>Uygulama Android ve iOS'ta sunulur.</p>
 
 <h2>1. Topladığımız Veriler</h2>
 <table>
@@ -44,6 +45,14 @@ kullanılabilir</td></tr>
 <tr><td>Ad ve profil fotoğrafı bağlantısı</td><td>Yalnızca Google ile
 girişte Google hesabınızdan gelir; ad, uygulamada size adınızla
 seslenmek için kullanılır</td><td>Hayır — yalnızca Google ile giriş
+yapılırsa</td></tr>
+<!-- Neden: Apple ile Giriş yalnız iOS'ta; istenen kapsam ad + e-posta, ad ilk girişte gelir ve hesaba
+     yazılır (auth_service.dart signInWithApple, _appleAdiniKaydet; apple_giris.dart appleTamAd). -->
+<tr><td>Apple ile Giriş bilgileri (iOS): adınız (yalnızca ilk
+girişte), e-posta adresiniz (isterseniz Apple'ın gizli yönlendirme
+adresi) ve Apple kullanıcı kimliğiniz</td><td>Hesap oluşturma ve
+giriş; ad, uygulamada size adınızla seslenmek için
+kullanılır</td><td>Hayır — yalnızca Apple ile giriş
 yapılırsa</td></tr>
 <tr><td>Sınav ve soru yanıtları</td><td>İlerleme takibi, zayıf
 konu analizi, Geçme Garantisi şartlarının hesaplanması</td>
@@ -70,7 +79,8 @@ bilgileriniz <strong>toplanmaz.</strong> IP adresiniz üzerinden
 yalnızca genel (yaklaşık) konum tahmini yapılabilir (bkz. 2. ve
 3. bölüm). Ödeme kartı bilgileriniz
 uygulamaya hiçbir zaman ulaşmaz; ödemeler Google Play üzerinden
-yapılır.</p>
+yapılır. iOS'ta ödeme App Store üzerinden yapılır; kart bilginiz
+bize ulaşmaz.</p>
 
 <h2>2. Verilerin Paylaşıldığı Hizmetler</h2>
 <ul>
@@ -90,7 +100,8 @@ Google ile paylaşılan veriler 3. bölümde açıklanmıştır.</p>
 <h2>3. Reklamlar (Google AdMob)</h2>
 <p>Uygulamada isteğe bağlı <strong>ödüllü reklamlar</strong>
 gösterilebilir. Reklamı izleyip izlememeyi siz seçersiniz.
-<strong>Premium kullanıcılara reklam gösterilmez.</strong></p>
+<strong>Premium kullanıcılara reklam gösterilmez.</strong>
+iOS sürümünde şu an reklam gösterilmez.</p>
 <p>Reklam hizmetini <strong>Google AdMob (Google LLC)</strong>
 sağlar. Reklam gösterimi etkinken Google'ın reklam SDK'sı aşağıdaki
 verileri otomatik olarak toplar ve Google ile paylaşır:</p>
@@ -135,6 +146,10 @@ itiraz etme hakkına sahipsiniz.</p>
 <p>Hesabınızı uygulama içinden <em>Profil → Hesabı Sil</em>
 adımıyla ya da
 <a href="delete_account.html">bu sayfadan</a> silebilirsiniz.</p>
+<!-- Neden: iptal silmeden önce apple-revoke ile istenir (auth_service.dart deleteAccount). -->
+<p>Apple ile giriş yaptıysanız, hesabınızı iOS uygulaması içinden
+silerken Apple ile Giriş yetkisinin iptali de Apple'dan
+istenir.</p>
 
 <h2>6. Çocukların Gizliliği</h2>
 <p>Uygulama 18 yaş ve üzeri kullanıcılara yöneliktir. Bilerek
